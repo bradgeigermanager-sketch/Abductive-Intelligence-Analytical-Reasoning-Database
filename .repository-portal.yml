@@ -1,0 +1,45 @@
+version: 1
+repository: bradgeigermanager-sketch/Abductive-Intelligence-Analytical-Reasoning-Database
+title: Abductive Intelligence and Analytical Reasoning Database
+description: A conceptual and schema library for evidence-centred investigations, abductive hypotheses, confidence and uncertainty, entity resolution, ontology, and auditable decisions.
+welcome: This portal organizes the existing design notes as a connected conceptual library. The materials are design proposals and examples; inclusion does not certify schema consistency, production readiness or empirical validation.
+start_here:
+  - README.md
+  - usage_guides_AIARD.txt
+  - postgresql_schema_AIARD.txt
+  - json_schemas_AIARD.txt
+  - entity_resolution_AIARD.txt
+sections:
+  - id: user-and-analyst-guides
+    title: Usage and analyst guides
+    include: [usage_guides_AIARD.txt]
+  - id: database-schema
+    title: PostgreSQL relational schema
+    include: [postgresql_schema_AIARD.txt]
+  - id: machine-readable-schemas
+    title: JSON schemas and data contracts
+    include: [json_schemas_AIARD.txt]
+  - id: entity-resolution
+    title: Entity resolution and identity model
+    include: [entity_resolution_AIARD.txt, supertype_-_subtype_entity_relationships_AIARD.txt]
+  - id: ontology-and-knowledge
+    title: Knowledge ontology and reusable patterns
+    include: [knowledge_ontology_database_AIARD.txt]
+  - id: evaluation-and-reasoning
+    title: Evaluation and reasoning tables
+    include: [evaluation_reasoning_tables_AIARD.txt]
+overrides:
+  README.md: {category: overview, tags: [start-here]}
+  usage_guides_AIARD.txt: {category: analyst-guide, tags: [workflow, evidence, reasoning]}
+  postgresql_schema_AIARD.txt: {category: database-schema, tags: [postgresql, relational-model]}
+  json_schemas_AIARD.txt: {category: data-contracts, tags: [json-schema, validation]}
+  entity_resolution_AIARD.txt: {category: entity-resolution, tags: [aliases, provenance, identity]}
+  supertype_-_subtype_entity_relationships_AIARD.txt: {category: entity-model, tags: [supertype, subtype, relationships]}
+  knowledge_ontology_database_AIARD.txt: {category: knowledge-ontology, tags: [patterns, indicators, knowledge-objects]}
+  evaluation_reasoning_tables_AIARD.txt: {category: evaluation-framework, tags: [evaluation, reasoning]}
+exclude:
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
